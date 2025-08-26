@@ -5,9 +5,10 @@
  </p>
 </div
  
-<div align="center">
- <img src="" 
-  height="150px" width="1000px"/> 
+<div display= "flex">
+ <div>
+  <p>Animation here soon</p>
+ </div>
 </div>
 
 
@@ -16,13 +17,17 @@
 <hr>
 
 <pre>
-💻 
+💻 Frontend developer: checkout my pasion for <a href=" Working on it " target="_blank" >Coffee</a>
 📚 I am a student at the univerity of 'Tec de Monterrey'
 🔭 Working on my Backend skills
 🌟 Main languages: Python, JavaScript
 🚩 I have a strong interest in Web Development and Cybersecurity.
-🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href="_" target="_blank">MY RESUME.</a>
+🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href=" almost ready " target="_blank">MY RESUME.</a>
 </pre>
 <hr>
 
 [![Python](https://img.shields.io/badge/Code-Python-blue.svg)](https://shields.io/)
+[![JS](https://img.shields.io/badge/Code-JS-yellow.svg)](https://shields.io/)
+[![Front](https://img.shields.io/badge/Dev-FrontEnd-purple.svg)](https://shields.io/)
+
+
