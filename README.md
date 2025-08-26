@@ -1,7 +1,7 @@
 
 <div>
  <p align="center">
-  <a href="https://github.com/rox-dotcom"><img src="https://readme-typing-svg.herokuapp.com?color=%7B2CBF&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+page;I+am+rox-dotcom;I+am+a+student+in+Computer+Science;Web+Dev;Cybersecurity+enthusiast;Always+learning+something+new;"></a>
+  <a href="https://github.com/rox-dotcom"><img src="https://readme-typing-svg.herokuapp.com?color=%7B2CBF&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+page;I+am+rox-dotcom;I+am+a+student+in+Computer+Science;Web+Dev+(Mostly+Frontend);Cybersecurity+enthusiast;Coffee+Lover+<3;"></a>
  </p>
 </div
  
@@ -17,7 +17,7 @@
 <hr>
 
 <pre>
-💻 Frontend developer: checkout my pasion for <a href=" Working on it " target="_blank" >Coffee</a>
+💻 Frontend developer: checkout my passion for <a href=" Working on it " target="_blank" >Coffee</a>
 📚 I am a student at the univerity of 'Tec de Monterrey'
 🔭 Working on my Backend skills
 🌟 Main languages: Python, JavaScript
