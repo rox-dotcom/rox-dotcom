@@ -17,12 +17,12 @@
 <hr>
 
 <pre>
-💻 Frontend developer: checkout my passion for <a href=" Working on it " target="_blank" >Coffee</a>
+💻 HI...
 📚 I am a student at the univerity of 'Tec de Monterrey'
 🔭 Working on my Backend skills
-🌟 Main languages: Python, JavaScript
-🚩 I have a strong interest in Web Development and Cybersecurity.
-🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href=" almost ready " target="_blank">MY RESUME.</a>
+🌟 Main languages: Python
+🚩 I have a strong interest in Web Architecture & Cybersecurity.
+🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href="https://drive.google.com/file/d/1Entep4fnZiLnpcjPgGTzabrBpHKZXJdQ/view?usp=sharing" target="_blank">MY RESUME.</a>
 </pre>
 <hr>
 
