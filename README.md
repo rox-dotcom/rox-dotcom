@@ -20,7 +20,7 @@
 🔭 Working on my Backend skills
 🌟 Main languages: Python
 🚩 I have a strong interest in Web Architecture & Cybersecurity.
-🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href="https://drive.google.com/file/d/1EQviyCiMe-LDXZfCLcjTl8BR7JR_hYoy/view?usp=sharing" target="_blank">MY RESUME.</a>
+🤔 I’m currently open for: <b>An Intern</b> or a new <b>job opportunity</b>, this is <a href="https://drive.google.com/file/d/1Entep4fnZiLnpcjPgGTzabrBpHKZXJdQ/view?usp=sharing" target="_blank">MY RESUME.</a>
 </pre>
 <hr>
 
