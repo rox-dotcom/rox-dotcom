@@ -1,20 +1,18 @@
 
+
+
 <div>
  <p align="center">
   <a href="https://github.com/rox-dotcom"><img src="https://readme-typing-svg.herokuapp.com?color=%7B2CBF&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+page;I+am+rox-dotcom;I+am+a+student+in+Computer+Science;Web+Dev+(Mostly+Frontend);Cybersecurity+enthusiast;Coffee+Lover+<3;"></a>
  </p>
 </div
  
-<div display= "flex">
- <div>
-  <p>Animation here soon</p>
- </div>
-</div>
 
-
-## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
+<picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture>
 
 <hr>
+ 
+ About me
 
 <pre>
 💻 HI...
