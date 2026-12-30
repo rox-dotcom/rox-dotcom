@@ -11,8 +11,3 @@
 <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture>
 
 
-[![System-Verilog](https://img.shields.io/badge/Code-Python-blue.svg)](https://shields.io/)
-[![C++](https://img.shields.io/badge/Code-JS-yellow.svg)](https://shields.io/)
-[![Verification](https://img.shields.io/badge/Dev-FrontEnd-purple.svg)](https://shields.io/)
-
-
